@@ -26,9 +26,9 @@ Barbarian | 85 | 1610 | 54 | 1700 | 30 | 212 | 2.25 | 145 | 1.5 | 1300 | 45 | 15
 ## Act 1 Rogue Scout
 
 - Can't equip Amazon specific items.
-- +X To All Skill Levels works.
-- +X To Amazon Skills/Tabs does not work.
-- +X To Each Skill (Magic Arrow, etc.) works.
+- +X To All Skill Levels **works**.
+- +X To Amazon Skills/Tabs **does not** work.
+- +X To Each Skill (Magic Arrow, etc.) **works**.
 - Oskill bonuses of their inherent skills are capped at +3 per character.
 - Their inherent skills work as a synergy for an aura item.
 
@@ -50,10 +50,43 @@ Barbarian | 85 | 1610 | 54 | 1700 | 30 | 212 | 2.25 | 145 | 1.5 | 1300 | 45 | 15
 
 ## Act 2 Desert Mercenary
 
+- Can't equip Paladin specific items.
+- +X To All Skill Levels **works**.
+- +X To Paladin Skills/Tabs **does not** work.
+- +X To Each Skill (Might, etc.) **works**.
+- Oskill bonuses of their inherent skills are capped at +3 per character.
+- Their inherent skills work as a synergy for an aura item.
+
+### All Mercenaries
+
+- Uses Jab, Lightning Strike, Vengeance and an Aura.
+- Vengence and Lightning Strike can kill some PIs and still can leech if the target isn't PI.
+- Have less life regeneration than Barbarian hirelings. To make up for this, they need better equipment (more Max Life, Life Leech and DR%).
+
+### Auras
+
+- Sometimes it takes some minutes that they activate the Aura.
+- I'm not saying that Act 2 Mercenaries are weak, but their aura level is generally nerfed in ES. This is because the aura made them better than the other hirelings in LoD. Auras are not so strong when they are naked, but you can boost the aura level with +Skill items.
+- Might and Fanaticism are good for physical attacking characters.
+- Conviction is of course the best aura for the casters. Offensive Barbarian is another good option for casters, especially when you can use Conviction by an item.
+
+Auras:
+- Normal – Combat: Defiance
+- Normal – Defense: Prayer
+- Normal – Offense: Holy Fire
+- Nightmare – Combat: Might
+- Nightmare – Defense: Meditation
+- Nightmare – Offense: Thorns
+- Hell – Combat: Conviction
+- Hell – Defense: Concentration
+- Hell – Offense: Fanaticism
+
+## Act 3 Eastern Sorcerer
+
 - Can't equip Sorceress specific items.
-- +X To All Skill Levels works.
-- +X To Sorceress Skills/Tabs does not work.
-- +X To Each Skill (Fire Ball, etc.) works.
+- +X To All Skill Levels **works**.
+- +X To Sorceress Skills/Tabs **does not** work.
+- +X To Each Skill (Fire Ball, etc.) **works**.
 - Oskill bonuses of their inherent skills are capped at +3 per character.
 - Their inherent skills work as a synergy for an aura item.
 
@@ -79,9 +112,9 @@ Barbarian | 85 | 1610 | 54 | 1700 | 30 | 212 | 2.25 | 145 | 1.5 | 1300 | 45 | 15
 ## Act 5 Barbarian
 
 - Can equip Barbarian specific items.
-- +X To All Skill Levels works.
-- +X To Barbarian Skills/Tabs does not work.
-- +X To Each Skill (Shout, etc.) works.
+- +X To All Skill Levels **works**.
+- +X To Barbarian Skills/Tabs **does not** work.
+- +X To Each Skill (Shout, etc.) **works**.
 - Oskill bonuses of their inherent skills are capped at +3 per character.
 - Their inherent skills work as a synergy for an aura item.
 
