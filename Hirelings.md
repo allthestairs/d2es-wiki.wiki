@@ -34,6 +34,7 @@ Barbarian | 85 | 1610 | 54 | 1700 | 30 | 212 | 2.25 | 145 | 1.5 | 1300 | 45 | 15
 
 ### Fire Rogue
 
+- [Skill Table](#rogue-fire)
 - Uses Inner Sight, Magic Arrow, Slow Missiles, Exploding Arrow, Immolation Arrow, Poison Arrow and Strafe.
 - No aura or warcries, but Inner Sight now reduces monster's Defense by percent, and also reduces monster's Physical Resist (works on top of the curse Amplify Damage, etc.).
 - Slow Missile also helps a lot, especially in Act 5 and Andariel's Dressing Room.
@@ -41,6 +42,7 @@ Barbarian | 85 | 1610 | 54 | 1700 | 30 | 212 | 2.25 | 145 | 1.5 | 1300 | 45 | 15
 
 ### Cold Rogue
 
+- [Skill Table](#rogue-cold)
 - Uses Inner Sight, Magic Arrow, Slow Missiles, Ice Arrow, Freezing Arrow, Lightning Arrow and Legendary Arrow.
 - No aura or warcries, but Inner Sight now reduces monster's Defense by percent, and also reduces monster's Physical Resist (works on top of the curse Amplify Damage, etc.).
 - Slow Missile also helps a lot, especially in Act 5 and Andariel's Dressing Room.
@@ -70,16 +72,16 @@ Barbarian | 85 | 1610 | 54 | 1700 | 30 | 212 | 2.25 | 145 | 1.5 | 1300 | 45 | 15
 - Might and Fanaticism are good for physical attacking characters.
 - Conviction is of course the best aura for the casters. Offensive Barbarian is another good option for casters, especially when you can use Conviction by an item.
 
-Auras:
-- Normal – Combat: Defiance
-- Normal – Defense: Prayer
-- Normal – Offense: Holy Fire
-- Nightmare – Combat: Might
-- Nightmare – Defense: Meditation
-- Nightmare – Offense: Thorns
-- Hell – Combat: Conviction
-- Hell – Defense: Concentration
-- Hell – Offense: Fanaticism
+Auras (links to skill tables):
+- [Normal – Combat](#desert-mercenary-normal---combat): Defiance
+- [Normal - Defense](#desert-mercenary-normal---defense): Prayer
+- [Normal – Offense(#desert-mercenary-normal---offense): Holy Fire
+- [Nightmare – Combat](#desert-mercenary-nightmare---combat): Might
+- [Nightmare – Defense](#desert-mercenary-nightmare---defense): Meditation
+- [Nightmare – Offense](#desert-mercenary-nightmare---offense): Thorns
+- [Hell – Combat](#desert-mercenary-hell---combat): Conviction
+- [Hell – Defense](#desert-mercenary-hell---defense): Concentration
+- [Hell – Offense](#desert-mercenary-hell---offense): Fanaticism
 
 ## Act 3 Eastern Sorcerer
 
@@ -92,18 +94,21 @@ Auras:
 
 ### Fire Sorcerer
 
+- [Skill Table](#eastern-sorcerer-fire)
 - Uses Protection From Fire, Shock Wave, Fire Ball, Fissure, Immolation and Creeping Doom.
 - Shock Wave and Creeping Doom stuns monsters.
 - Perhaps the least characteristic one, but deals the largest damage of the three.
 
 ### Cold Sorcerer
 
+- [Skill Table](#eastern-sorcerer-cold)
 - Uses Protection From Cold, Tornado, Glacial Spike, Ice Nova, Winter Fury and Frozen Orb.
 - Ice Nova, Winter Fury and Frozen Orb chills and Glacial Spike freezes non CI monsters.
 - Cannot Be Frozen from Protection From Cold incredibly benefits summoners, even if some corpses are destroyed by Cold Spells.
 
 ### Lightning Sorcerer
 
+- [Skill Table](#eastern-sorcerer-lightning)
 - Uses Protection From Lightning, Static Field, Lightning, Chain Lightning, Lightning Hydra, Bone Spirit and Time Stop.
 - Protection From Lightning is the most popular protection aura because of the nasty Black Souls.
 - They cast Time Stop only from time to time, but it reduces the threat of monsters like Holy Freeze.
@@ -120,6 +125,7 @@ Auras:
 
 ### Defensive Barbarian
 
+- [Skill Table](#barbarian-defense)
 - Uses Stun, Concentrate, Battle Orders, Shout and Battle Command
 - Battle Orders and Shout combo is useful for all classes, especially melee characters.
 - Not only BO and Shout but also Stun and Concentrate make them the toughest hirelings in the game. They can stay alive with relatively cheap gears.
@@ -127,6 +133,8 @@ Auras:
 
 ### Offensive Barbarian
 
+
+- [Skill Table](#barbarian-offense)
 - Uses Bash, Concentrate, Waycry, Ancient's Call and Battle Command
 - Has no life boost or def boost, but Warcry effectively stuns nearby monsters to attack safely.
 - Ancient's Call works like a curse, but it amazingly reduces all kinds of resistance, including Poison and Magic.
