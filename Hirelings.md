@@ -504,7 +504,7 @@ Auras:
 
 #### Level 85-
 | Freq | Skills | Slvl | Slvl/Lvl
-| -- | -- | -- | --140 | Normal Attack | -- | --
+| -- | -- | -- | --
 70 | Normal Attack | -- | --
 75 | Stun | 29 | 0.4375
 75 | Concentrate | 19 | 0.3125
