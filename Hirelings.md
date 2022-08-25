@@ -451,7 +451,8 @@ Barbarian | 85 | 1610 | 54 | 1700 | 30 | 212 | 2.25 | 145 | 1.5 | 1300 | 45 | 15
 
 #### Level 30-64
 | Freq | Skills | Slvl | Slvl/Lvl
-| -- | -- | -- | --140 | Normal Attack | -- | --
+| -- | -- | -- | --
+140 | Normal Attack | -- | --
 25 | Stun | 8 | 0.4375
 25 | Concentrate | 4 | 0.3125
 20 | Battle Orders | 1 | 0.1875
@@ -460,7 +461,7 @@ Barbarian | 85 | 1610 | 54 | 1700 | 30 | 212 | 2.25 | 145 | 1.5 | 1300 | 45 | 15
 
 #### Level 65-84
 | Freq | Skills | Slvl | Slvl/Lvl
-| -- | -- | -- | --140 | Normal Attack | -- | --
+| -- | -- | -- | --
 105 | Normal Attack | -- | --
 50 | Stun | 21 | 0.4375
 50 | Concentrate | 13 | 0.3125
@@ -482,7 +483,7 @@ Barbarian | 85 | 1610 | 54 | 1700 | 30 | 212 | 2.25 | 145 | 1.5 | 1300 | 45 | 15
 
 #### Level 30-64
 | Freq | Skills | Slvl | Slvl/Lvl
-| -- | -- | -- | --140 | Normal Attack | -- | --
+| -- | -- | -- | --
 130 | Normal Attack | -- | --
 25 | Bash | 8 | 0.4375
 25 | Concentrate | 4 | 0.3125
@@ -492,7 +493,7 @@ Barbarian | 85 | 1610 | 54 | 1700 | 30 | 212 | 2.25 | 145 | 1.5 | 1300 | 45 | 15
 
 #### Level 65-84
 | Freq | Skills | Slvl | Slvl/Lvl
-| -- | -- | -- | --140 | Normal Attack | -- | --
+| -- | -- | -- | --
 80 | Normal Attack | -- | --
 50 | Bash | 21 | 0.4375
 50 | Concentrate | 13 | 0.3125
@@ -502,7 +503,7 @@ Barbarian | 85 | 1610 | 54 | 1700 | 30 | 212 | 2.25 | 145 | 1.5 | 1300 | 45 | 15
 
 #### Level 85-
 | Freq | Skills | Slvl | Slvl/Lvl
-| -- | -- | -- | --140 | Normal Attack | -- | --
+| -- | -- | -- | --
 30 | Normal Attack | -- | --
 75 | Bash | 29 | 0.4375
 75 | Concentrate | 19 | 0.3125
