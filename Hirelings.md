@@ -75,7 +75,7 @@ Barbarian | 85 | 1610 | 54 | 1700 | 30 | 212 | 2.25 | 145 | 1.5 | 1300 | 45 | 15
 Auras (links to skill tables):
 - [Normal – Combat](#desert-mercenary-normal---combat): Defiance
 - [Normal - Defense](#desert-mercenary-normal---defense): Prayer
-- [Normal – Offense(#desert-mercenary-normal---offense): Holy Fire
+- [Normal – Offense](#desert-mercenary-normal---offense): Holy Fire
 - [Nightmare – Combat](#desert-mercenary-nightmare---combat): Might
 - [Nightmare – Defense](#desert-mercenary-nightmare---defense): Meditation
 - [Nightmare – Offense](#desert-mercenary-nightmare---offense): Thorns
